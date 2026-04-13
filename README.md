@@ -12,6 +12,6 @@
 - This project was created to practice REST API and WebClient.
 - This service runs on port 8082.
 
-- Second part: [My Little Shop repository](https://github.com/jswiet/Microservices-My-Little-Shop.git)
+- Second part: [My Little Shop repository](https://github.com/jswiet/Microservices-My-Little-Shop)
 
  _Work in progress, with more features planned for future updates._
